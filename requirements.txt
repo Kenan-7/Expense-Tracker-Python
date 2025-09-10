@@ -1,0 +1,7 @@
+# Core dependencies (required)
+# No external dependencies required for basic functionality
+# Uses only Python standard library: argparse, csv, datetime, os, sys
+
+# Optional dependencies for stretch goals
+matplotlib>=3.5.0  # For generating charts
+
